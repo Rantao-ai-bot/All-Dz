@@ -1,34 +1,284 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-  <link rel="stylesheet" href="./css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дві моделі роботи FrontEnd-розробника</title>
+    <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
-  <article class="course-card">
-    <img
-        class="course-card__image"
-        src="https://tse3.mm.bing.net/th/id/OIP.pfj-w2f2ZSct4Nq4-121vwHaEw?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
-        alt="Ноутбук із відкритою вебсторінкою"
-    >
 
-    <div class="course-card__content">
-        <span class="course-card__tag">FrontEnd</span>
+    <header class="site-header">
+        <div class="page-container header-content">
+            <a href="#" class="logo">FRONT<span>END</span></a>
 
-        <h3 class="course-card__title">
-            Створи свій перший сайт
-        </h3>
+            <nav class="navigation">
+                <a href="#models">Моделі роботи</a>
+                <a href="#task">Завдання</a>
+                <a href="#brief">Brief</a>
+                <a href="#scope">Scope</a>
+                <a href="#estimate">Estimate</a>
+            </nav>
+        </div>
+    </header>
 
-        <p class="course-card__text">
-            Практичний курс з HTML та CSS.
-        </p>
+    <main>
+        <section class="intro">
+            <div class="page-container intro-content">
+                <p class="eyebrow">НАВЧАЛЬНИЙ ПРОЄКТ</p>
 
-        <a class="course-card__button" href="#">
-            Детальніше
-        </a>
-    </div>
-</article>
+                <h1>Дві моделі роботи FrontEnd-розробника</h1>
+
+                <p class="intro-description">
+                    Company vs Freelance: як організована робота,
+                    спілкування з клієнтом та оцінювання завдань.
+                </p>
+
+                <a href="#models" class="main-button">Почати навчання</a>
+            </div>
+        </section>
+
+        <section class="content-section" id="models">
+            <div class="page-container">
+                <p class="section-number">01 / MODELS</p>
+                <h2>Дві моделі роботи</h2>
+
+                <div class="model-grid">
+                    <article class="model-card">
+                        <span class="card-label">01</span>
+                        <h3>Company</h3>
+                        <p>
+                            Робота в компанії передбачає командну взаємодію,
+                            розподіл обов'язків та роботу над спільними проєктами.
+                        </p>
+                        <ul>
+                            <li>Робота в команді</li>
+                            <li>Спільні цілі</li>
+                            <li>Постійна комунікація</li>
+                            <li>Розподіл завдань</li>
+                        </ul>
+                    </article>
+
+                    <article class="model-card">
+                        <span class="card-label">02</span>
+                        <h3>Freelance</h3>
+                        <p>
+                            Фриланс передбачає самостійну роботу з клієнтами,
+                            планування часу та узгодження умов проєкту.
+                        </p>
+                        <ul>
+                            <li>Самостійна організація</li>
+                            <li>Спілкування з клієнтом</li>
+                            <li>Оцінювання роботи</li>
+                            <li>Контроль дедлайнів</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section task-section" id="task">
+            <div class="page-container">
+                <p class="section-number">02 / TASK</p>
+                <h2>Одне завдання — Hero для фотографа</h2>
+
+                <p class="section-description">
+                    Потрібно створити головний екран сайту фотографа,
+                    використовуючи HTML та CSS.
+                </p>
+
+                <div class="task-box">
+                    <div class="task-text">
+                        <span class="small-label">HERO SECTION</span>
+                        <h3>Збережу ваші найважливіші моменти</h3>
+                        <p>
+                            Індивідуальні та сімейні фотосесії
+                            у природному стилі.
+                        </p>
+
+                        <div class="task-buttons">
+                            <a href="#brief" class="main-button">
+                                Забронювати зйомку
+                            </a>
+                            <a href="#brief" class="secondary-button">
+                                Переглянути портфоліо
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="task-image">
+                        <div class="image-placeholder">
+                            <span>PHOTO</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="requirements">
+                    <div>
+                        <h4>Desktop</h4>
+                        <p>Текст ліворуч, фото праворуч.</p>
+                    </div>
+
+                    <div>
+                        <h4>Mobile</h4>
+                        <p>Фото розташоване під текстом.</p>
+                    </div>
+
+                    <div>
+                        <h4>JavaScript</h4>
+                        <p>Не потрібен.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section" id="brief">
+            <div class="page-container">
+                <p class="section-number">03 / CLIENT BRIEF</p>
+                <h2>Що повідомив клієнт?</h2>
+
+                <div class="brief-grid">
+                    <article class="brief-item">
+                        <span class="brief-icon">01</span>
+                        <h3>Заголовок</h3>
+                        <p>«Збережу ваші найважливіші моменти»</p>
+                    </article>
+
+                    <article class="brief-item">
+                        <span class="brief-icon">02</span>
+                        <h3>Опис</h3>
+                        <p>«Індивідуальні та сімейні фотосесії у природному стилі»</p>
+                    </article>
+
+                    <article class="brief-item">
+                        <span class="brief-icon">03</span>
+                        <h3>Кнопки</h3>
+                        <p>«Забронювати зйомку» та «Переглянути портфоліо»</p>
+                    </article>
+
+                    <article class="brief-item">
+                        <span class="brief-icon">04</span>
+                        <h3>Кольори</h3>
+                        <p>Білий, темно-сірий та теплий бежевий.</p>
+                    </article>
+                </div>
+
+                <div class="notice">
+                    <h3>Чого не вистачає в Brief?</h3>
+                    <p>
+                        Не вказано точні розміри зображення, шрифти,
+                        конкретні відтінки кольорів та посилання на фотографію.
+                        Ці деталі потрібно уточнити у клієнта.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section scope-section" id="scope">
+            <div class="page-container">
+                <p class="section-number">04 / SCOPE</p>
+                <h2>Виправлення чи нова задача?</h2>
+
+                <p class="section-description">
+                    Важливо розрізняти виправлення вже погодженої роботи
+                    та додавання нових можливостей.
+                </p>
+
+                <div class="scope-list">
+                    <div class="scope-row">
+                        <span class="scope-number">01</span>
+                        <p>Кнопки виходять за межі екрана.</p>
+                        <span class="status correction">Виправлення</span>
+                    </div>
+
+                    <div class="scope-row">
+                        <span class="scope-number">02</span>
+                        <p>Додати секцію з відгуками.</p>
+                        <span class="status new-task">Нова задача</span>
+                    </div>
+
+                    <div class="scope-row">
+                        <span class="scope-number">03</span>
+                        <p>Колір кнопки не відповідає макету.</p>
+                        <span class="status correction">Виправлення</span>
+                    </div>
+
+                    <div class="scope-row">
+                        <span class="scope-number">04</span>
+                        <p>Створити форму бронювання.</p>
+                        <span class="status new-task">Нова задача</span>
+                    </div>
+
+                    <div class="scope-row">
+                        <span class="scope-number">05</span>
+                        <p>Фото обрізається неправильно.</p>
+                        <span class="status correction">Виправлення</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section estimate-section" id="estimate">
+            <div class="page-container">
+                <p class="section-number">05 / ESTIMATE</p>
+                <h2>Оцінювання роботи</h2>
+
+                <p class="section-description">
+                    Замість оцінювання всієї Hero-секції одним великим завданням
+                    потрібно розділити роботу на маленькі кроки.
+                </p>
+
+                <div class="estimate-list">
+                    <div class="estimate-item">
+                        <span>01</span>
+                        <div>
+                            <h3>Аналіз Brief</h3>
+                            <p>Перевірити вимоги та уточнити деталі.</p>
+                        </div>
+                    </div>
+
+                    <div class="estimate-item">
+                        <span>02</span>
+                        <div>
+                            <h3>Створення HTML</h3>
+                            <p>Підготувати структуру Hero-секції.</p>
+                        </div>
+                    </div>
+
+                    <div class="estimate-item">
+                        <span>03</span>
+                        <div>
+                            <h3>Написання CSS</h3>
+                            <p>Додати кольори, шрифти та розташування елементів.</p>
+                        </div>
+                    </div>
+
+                    <div class="estimate-item">
+                        <span>04</span>
+                        <div>
+                            <h3>Адаптивність</h3>
+                            <p>Налаштувати відображення для мобільних пристроїв.</p>
+                        </div>
+                    </div>
+
+                    <div class="estimate-item">
+                        <span>05</span>
+                        <div>
+                            <h3>Перевірка</h3>
+                            <p>Перевірити кнопки, текст та зображення.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="page-container">
+            <a href="#" class="logo footer-logo">FRONT<span>END</span></a>
+            <p>Навчальний проєкт про роботу FrontEnd-розробника.</p>
+        </div>
+    </footer>
+
 </body>
 </html>
